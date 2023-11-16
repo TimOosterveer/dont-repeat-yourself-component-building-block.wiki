@@ -7,3 +7,57 @@ In deze schets heb ik het component gesplitst in delen, hierin heb ik meerdere v
 Na de chart heb ik een breakdown schets gemaakt, dit gaat over een filter functie waarop je kan zien welke stekjes makkelijk/moeilijk zijn om te onderhouden.
 
 ![IMG_0352](https://github.com/TimOosterveer/dont-repeat-yourself-component-building-block/assets/62908209/a1142922-4ff7-49a2-a0c7-bfb089e8e148)
+
+
+***
+
+## Bouwen 
+
+Ik ben begonnen met het bouwen met de filter, helaas ging dit soepel en is het moeilijk om werkend te krijgen. Toch heb ik een opzetje gemaakt waarin ik probeer te filteren.
+
+### Component 
+
+Dit is component waar ik probeer te filteren:
+
+```js
+<script>
+	import { onMount } from 'svelte';
+
+	export let data;
+
+	// let alle = 'Alle';
+	// let makkelijk = 'Makkelijk';
+	// let uitdagend = 'Uitdagend';
+
+  let selectedMaintenance = 'Alle'; // 'Alle' als default waarde
+  
+  // Functie om de stekjes te filteren op onderhoudsniveau
+  function filterStekjes(stekje) {
+    if (selectedMaintenance === 'Alle') {
+      return true; // Toon alle stekjes als 'Alle' is geselecteerd
+    } else {
+      return stekje.onderhoud === selectedMaintenance;
+    }
+  }
+
+</script>
+```
+
+```html
+<section class="wrapper">
+	{#each data.stekjes.filter(filterStekjes) as stekje}
+		<a href={stekje.slug}>
+			<article>
+				<img src={stekje.fotos[0].url} alt="foto van {stekje.naam}" />
+				<div>
+					<h3>{stekje.naam}</h3>
+					<p>{stekje.onderhoud}</p>
+				</div>
+			</article>
+		</a>
+	{/each}
+</section>
+```
+
+
+
