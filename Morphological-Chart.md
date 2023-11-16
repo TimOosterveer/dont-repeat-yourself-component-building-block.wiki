@@ -8,6 +8,11 @@ Na de chart heb ik een breakdown schets gemaakt, dit gaat over een filter functi
 
 ![IMG_0352](https://github.com/TimOosterveer/dont-repeat-yourself-component-building-block/assets/62908209/a1142922-4ff7-49a2-a0c7-bfb089e8e148)
 
+Deze breakdown schets is met meer detail waar ik op filter.
+
+![IMG_0360 groot](https://github.com/TimOosterveer/dont-repeat-yourself-component-building-block/assets/62908209/bf1cb48d-4248-423d-a00a-4e4ddebfc045)
+
+
 
 ***
 
