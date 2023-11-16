@@ -20,7 +20,6 @@ Ik ben begonnen met het bouwen met de filter, helaas ging dit soepel en is het m
 Dit is component waar ik probeer te filteren:
 
 ```js
-<script>
 	import { onMount } from 'svelte';
 
 	export let data;
@@ -40,7 +39,6 @@ Dit is component waar ik probeer te filteren:
     }
   }
 
-</script>
 ```
 
 ```html
