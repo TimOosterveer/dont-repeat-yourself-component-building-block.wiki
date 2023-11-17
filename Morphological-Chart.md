@@ -64,5 +64,31 @@ Dit is component waar ik probeer te filteren:
 </section>
 ```
 
+Na aanpassingen aan de filter heb is de filter werkend met deze code:
+
+```js
+  export let data;
+  import { onMount } from 'svelte';
+
+  console.log(data);
+
+  let selected = ['makkelijk', 'uitdagend'];
+  const onderhouds = ['makkelijk', 'uitdagend'];
+  let filteredWorkshops = data.stekjes;
+
+  console.log(filteredWorkshops);
+
+  function filterWorkshops() {
+    if (selected.length > 0) {
+      filteredWorkshops = data.stekjes.filter((ond) => {
+        return selected.some((sel) => ond.onderhoud.toLowerCase().includes(sel.toLowerCase()));
+      });
+    } else {
+      filteredWorkshops = data.stekjes;
+    }
+  }
+``
+
+
 
 
